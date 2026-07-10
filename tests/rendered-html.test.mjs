@@ -7,11 +7,19 @@ async function render() {
   workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
 
-  return worker.fetch(
-    new Request("http://localhost/", { headers: { accept: "text/html" } }),
-    { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
-    { waitUntil() {}, passThroughOnException() {} },
-  );
+  const environment = { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } };
+  const context = { waitUntil() {}, passThroughOnException() {} };
+
+  for (const pathname of ["/", "/HistoryofRecording/"]) {
+    const response = await worker.fetch(
+      new Request(`http://localhost${pathname}`, { headers: { accept: "text/html" } }),
+      environment,
+      context,
+    );
+    if (response.status === 200) return response;
+  }
+
+  throw new Error("The finished page did not render at the root or Pages base path");
 }
 
 test("server-renders the finished recording history", async () => {

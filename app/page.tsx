@@ -299,7 +299,7 @@ export default function Home() {
           <DemoButton kind="cylinder" />
         </div>
         <figure className="era-image portrait reveal delay-1">
-          <img src="/media/edison.jpg" alt="Thomas Edison seated beside an early phonograph in 1878" />
+          <img src="media/edison.jpg" alt="Thomas Edison seated beside an early phonograph in 1878" />
           <figcaption>Thomas Edison and an early phonograph, c. 1878 · Library of Congress</figcaption>
         </figure>
       </section>
@@ -312,7 +312,7 @@ export default function Home() {
       <section className="era era-cream" id="copies">
         <div className="era-date reveal"><span>02</span>1887—1924</div>
         <figure className="object-stage reveal">
-          <img src="/media/berliner-disc.png" alt="An 1897 Berliner gramophone disc" />
+          <img src="media/berliner-disc.png" alt="An 1897 Berliner gramophone disc" />
           <div className="object-label"><span>Object 02</span>Berliner disc, 1897</div>
         </figure>
         <div className="era-copy reveal delay-1">
@@ -358,7 +358,7 @@ export default function Home() {
 
       <section className="tape-chapter" id="tape">
         <div className="tape-hero">
-          <img src="/media/tape.jpg" alt="A portable reel-to-reel tape recorder from around 1960" />
+          <img src="media/tape.jpg" alt="A portable reel-to-reel tape recorder from around 1960" />
           <div className="tape-overlay reveal">
             <p className="eyebrow acid">04 / 1940s—1960s</p>
             <h2>Sound becomes editable.</h2>
@@ -398,8 +398,8 @@ export default function Home() {
       <section className="era era-acid" id="portable">
         <div className="era-date reveal"><span>05</span>1963—1981</div>
         <div className="portable-gallery reveal">
-          <figure><img src="/media/cassette.jpg" alt="A compact cassette with visible tape reels" /><figcaption>Compact cassette · CC0</figcaption></figure>
-          <figure><img src="/media/walkman.jpg" alt="A Sony Walkman WM-2 portable cassette player" /><figcaption>Walkman WM-2 · Esa Sorjonen</figcaption></figure>
+          <figure><img src="media/cassette.jpg" alt="A compact cassette with visible tape reels" /><figcaption>Compact cassette · CC0</figcaption></figure>
+          <figure><img src="media/walkman.jpg" alt="A Sony Walkman WM-2 portable cassette player" /><figcaption>Walkman WM-2 · Esa Sorjonen</figcaption></figure>
         </div>
         <div className="era-copy reveal delay-1">
           <p className="eyebrow ink">Pocket music</p>
@@ -433,7 +433,7 @@ export default function Home() {
             <DemoButton kind="digital" />
           </div>
           <figure className="cd-stage reveal delay-1">
-            <img src="/media/cd.jpg" alt="Close-up of the iridescent data surface of a compact disc" />
+            <img src="media/cd.jpg" alt="Close-up of the iridescent data surface of a compact disc" />
             <div className="bit-labels" aria-hidden="true"><span>44.1 kHz</span><span>16 bit</span><span>2 channels</span></div>
           </figure>
         </div>

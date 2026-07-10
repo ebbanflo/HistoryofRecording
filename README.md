@@ -25,6 +25,20 @@ For a production build:
 npm run build
 ```
 
+For the GitHub Pages static export:
+
+```bash
+npm run build:pages
+```
+
+The export is written to `pages-dist` with all links and assets adjusted for the `/HistoryofRecording/` project path.
+
+## GitHub Pages
+
+The repository includes a GitHub Actions workflow that builds and deploys the static export whenever `main` changes. In the repository's **Settings → Pages**, set **Source** to **GitHub Actions**. The published address is:
+
+`https://ebbanflo.github.io/HistoryofRecording/`
+
 ## How the audio works
 
 The listening examples are synthesized in the browser when a visitor presses play. Oscillators, filters, controlled noise, saturation, wow/flutter, and compression demonstrate how cylinders, discs, tape, cassettes, digital audio, and streams can shape the same six-note phrase. No third-party audio files or copyrighted recordings are included.
@@ -49,5 +63,7 @@ Archival media is stored locally in `public/media` and credited on-page:
 - `app/layout.tsx` — document title, description, icons, and social metadata
 - `public/media` — credited archival imagery
 - `public/og.png` — generated social-preview artwork
+- `scripts/build-pages.mjs` — creates the server-free GitHub Pages edition
+- `.github/workflows/deploy-pages.yml` — builds and publishes GitHub Pages
 
 Built as an educational, non-commercial history of recorded music and sound.
